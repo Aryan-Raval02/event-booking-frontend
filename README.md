@@ -2,7 +2,10 @@
 
 Single-page application built with **React, TypeScript, Tailwind CSS, Vite, and Vitest + React Testing Library**.
 
+- **Live Frontend App**: https://events.aryanraval.pro
+- **Live Backend API**: https://api-events.aryanraval.pro (Health: https://api-events.aryanraval.pro/api/health)
 - **Backend Repository**: https://github.com/Aryan-Raval02/event-booking-backend
+- **Main Overview Repository**: https://github.com/Aryan-Raval02/event-booking-system
 
 ---
 
